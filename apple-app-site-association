@@ -3,7 +3,7 @@
     "apps": [],
     "details": [
       {
-        "appID": "REPLACE_WITH_YOUR_TEAM_ID.com.braydenwyllie.stack",
+        "appID": "KN23WF6RZG.com.braydenwyllie.stack",
         "paths": ["/stack-oauth/oauth*"]
       }
     ]
